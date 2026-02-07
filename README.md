@@ -1,4 +1,4 @@
-# Práctica de Estadística – Máster en Data Science
+# Estadística – Máster en Data Science
 
 Este repositorio contiene la práctica del módulo de Estadística del Máster en Data Science. El objetivo del trabajo es aplicar los principales conceptos estadísticos y de modelado vistos en clase, combinando análisis exploratorio, modelos de regresión y análisis de series temporales.
 
